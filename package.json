@@ -1,0 +1,23 @@
+{
+  "name": "clockfold",
+  "version": "1.0.0",
+  "description": "An offline civil-time ambiguity check with reproducible Knolo search receipts.",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/pack.mjs build",
+    "replay": "node scripts/pack.mjs replay",
+    "verify": "node scripts/pack.mjs verify",
+    "check": "node scripts/inspect.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/tools": "0.2.2"
+  }
+}
