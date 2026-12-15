@@ -1,0 +1,188 @@
+[
+  {
+    "id": "ny-fold",
+    "zone": "America/New_York",
+    "local": "2026-11-01T01:30",
+    "offsets": [
+      -240,
+      -300
+    ],
+    "transitions": [
+      {
+        "at": "2026-11-01T06:00Z",
+        "offset": -300
+      }
+    ],
+    "from": "2026-10-30T00:00Z",
+    "until": "2026-11-03T00:00Z",
+    "expected": {
+      "status": "fold",
+      "candidates": [
+        "2026-11-01T05:30Z",
+        "2026-11-01T06:30Z"
+      ],
+      "selected": null
+    }
+  },
+  {
+    "id": "ny-gap",
+    "zone": "America/New_York",
+    "local": "2026-03-08T02:30",
+    "offsets": [
+      -300,
+      -240
+    ],
+    "transitions": [
+      {
+        "at": "2026-03-08T07:00Z",
+        "offset": -240
+      }
+    ],
+    "from": "2026-03-06T00:00Z",
+    "until": "2026-03-10T00:00Z",
+    "expected": {
+      "status": "gap",
+      "candidates": [],
+      "selected": null
+    }
+  },
+  {
+    "id": "lord-howe-fold",
+    "zone": "Australia/Lord_Howe",
+    "local": "2026-04-05T01:45",
+    "offsets": [
+      660,
+      630
+    ],
+    "transitions": [
+      {
+        "at": "2026-04-04T15:00Z",
+        "offset": 630
+      }
+    ],
+    "from": "2026-04-03T00:00Z",
+    "until": "2026-04-07T00:00Z",
+    "expected": {
+      "status": "fold",
+      "candidates": [
+        "2026-04-04T14:45Z",
+        "2026-04-04T15:15Z"
+      ],
+      "selected": null
+    }
+  },
+  {
+    "id": "lord-howe-gap",
+    "zone": "Australia/Lord_Howe",
+    "local": "2026-10-04T02:15",
+    "offsets": [
+      630,
+      660
+    ],
+    "transitions": [
+      {
+        "at": "2026-10-03T15:30Z",
+        "offset": 660
+      }
+    ],
+    "from": "2026-10-02T00:00Z",
+    "until": "2026-10-06T00:00Z",
+    "expected": {
+      "status": "gap",
+      "candidates": [],
+      "selected": null
+    }
+  },
+  {
+    "id": "apia-skip",
+    "zone": "Pacific/Apia",
+    "local": "2011-12-30T12:00",
+    "offsets": [
+      -600,
+      840
+    ],
+    "transitions": [
+      {
+        "at": "2011-12-30T10:00Z",
+        "offset": 840
+      }
+    ],
+    "from": "2011-12-28T00:00Z",
+    "until": "2012-01-01T00:00Z",
+    "expected": {
+      "status": "gap",
+      "candidates": [],
+      "selected": null
+    }
+  },
+  {
+    "id": "kathmandu-gap",
+    "zone": "Asia/Kathmandu",
+    "local": "1986-01-01T00:05",
+    "offsets": [
+      330,
+      345
+    ],
+    "transitions": [
+      {
+        "at": "1985-12-31T18:30Z",
+        "offset": 345
+      }
+    ],
+    "from": "1985-12-30T00:00Z",
+    "until": "1986-01-03T00:00Z",
+    "expected": {
+      "status": "gap",
+      "candidates": [],
+      "selected": null
+    }
+  },
+  {
+    "id": "apia-next-day",
+    "zone": "Pacific/Apia",
+    "local": "2011-12-31T00:30",
+    "offsets": [
+      -600,
+      840
+    ],
+    "transitions": [
+      {
+        "at": "2011-12-30T10:00Z",
+        "offset": 840
+      }
+    ],
+    "from": "2011-12-28T00:00Z",
+    "until": "2012-01-01T00:00Z",
+    "expected": {
+      "status": "unique",
+      "candidates": [
+        "2011-12-30T10:30Z"
+      ],
+      "selected": "2011-12-30T10:30Z"
+    }
+  },
+  {
+    "id": "ny-gap-end",
+    "zone": "America/New_York",
+    "local": "2026-03-08T03:00",
+    "offsets": [
+      -300,
+      -240
+    ],
+    "transitions": [
+      {
+        "at": "2026-03-08T07:00Z",
+        "offset": -240
+      }
+    ],
+    "from": "2026-03-06T00:00Z",
+    "until": "2026-03-10T00:00Z",
+    "expected": {
+      "status": "unique",
+      "candidates": [
+        "2026-03-08T07:00Z"
+      ],
+      "selected": "2026-03-08T07:00Z"
+    }
+  }
+]
